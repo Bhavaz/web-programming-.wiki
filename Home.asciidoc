@@ -25,7 +25,7 @@ In the above HTML page I have added 4 block elements and inline elements.
 
 
 The block elements which I used are:
-1. div    (Division Tag)
+. div    (Division Tag)
 2. p      (Paragraph Tag)
 3. H1     (Heading Tag)
 4. H2     (Heading Tag)
