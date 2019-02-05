@@ -62,5 +62,7 @@ https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Task2/google.png
 ## TASK3
 https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/task3.0.png
 
-I have written the code for TicTac by creating 3x3 table using <table>. I have create 3 rows by using <tr> and columns by diving the rows using <td>.Later i have removed the borders and made a TicTac game table.
-Here ends my wiki for ICP1
+I have written the code for TicTac by creating 3x3 table using <table>. I have create 3 rows by using <tr> and columns by diving the rows using <td>.
+later i removed the border to make a tictac game table.
+
+Here ends my wiki for ICP1.
