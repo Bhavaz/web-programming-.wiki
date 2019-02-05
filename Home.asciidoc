@@ -13,13 +13,13 @@ image::https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/w
 Secondly, I have created Github account and installed Github Desktop app.
 
 ### Github Account
-https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/github%20web.png
+image::https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/github%20web.png[-]
 ### Github Application
-https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/git%20hub%20desktop.png
+image::https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/git%20hub%20desktop.png[-]
 
 ### HTML Page
-https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/task1.0.png
-https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/task1.1.png
+image::https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/task1.0.png[-]
+image::https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/task1.1.png[-]
 
 In the above HTML page I have added 4 block elements and inline elements.
 
@@ -42,25 +42,25 @@ The inline elements which I used are:
 
 
 I have also added images which are clickable i.e., they are redirected to other page when clicked, I did this by using Target="_blank" attribute.
-https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Task1/images/ABDe.jpg
+image::https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Task1/images/ABDe.jpg[-]
 
 I have even added a relevant YouTube video by using iframe tag.
-https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Task1/videos/AB%20de%20Villiers.mp4
+image::https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Task1/videos/AB%20de%20Villiers.mp4[-]
 
 ## TASK2
-https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/task2.0.png
+image::https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/task2.0.png[-]
 
 Downloaded the source code and ran the code given in the in-class folder.  
 Later, I have added 3 images in the html page.
 1.removed the sign-in button and added bell-notification icon in the navigation-bar block.
-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWA0ULrScgcf4z0dWYMaG94D2sDUfF05sPS9affqpUNNhDe03Y
+image::https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWA0ULrScgcf4z0dWYMaG94D2sDUfF05sPS9affqpUNNhDe03Y[-]
 2.user-icon int he navigation-bar block
-https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Task2/user-icon.jpg
+image::https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Task2/user-icon.jpg[-]
 3.recently used picture right below the google search bar.
-https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Task2/google.png
+image::https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Task2/google.png[-]
 
 ## TASK3
-https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/task3.0.png
+image::https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/task3.0.png[-]
 
 I have written the code for TicTac by creating 3x3 table using <table>. I have create 3 rows by using <tr> and columns by diving the rows using <td> later i removed the border to make a tictac game table.
 
