@@ -47,7 +47,7 @@ image::https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Task1/images/
 
 I have even added a relevant YouTube video by using iframe tag.
 
-image::https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Task1/videos/AB%20de%20Villiers.mp4[-]
+https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Task1/videos/AB%20de%20Villiers.mp4
 
 ## TASK2
 image::https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/task2.0.png[-]
