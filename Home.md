@@ -8,7 +8,7 @@ Here's is my Wiki.
 
 Firstly, I have installed WebStorm in my personal computer.
 
-https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/web%20storm.png
+![](https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/web%20storm.png)
 
 Secondly, I have created Github account and installed Github Desktop app.
 
