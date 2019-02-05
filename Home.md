@@ -22,6 +22,8 @@ https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/task1.0.
 https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/task1.1.png
 
 In the above HTML page I have added 4 block elements and inline elements.
+
+
 The block elements which I used are:
 1.div    (Division Tag)
 2.p      (Paragraph Tag)
@@ -29,13 +31,28 @@ The block elements which I used are:
 4.H2     (Heading Tag)
 5.ol     (Order List Tag)
 6.ul     (Unorder List Tag)
+
+
 The inline elements which I used are:
 1.span   (Span Tag)
 2.img    (Image Tag)
 3.b      (Bold Tag)
 4.a      (Anchor Tag)
 5.em     (Emphasis Tag)
+
+
 I have also added images which are clickable i.e., they are redirected to other page when clicked, I did this by using Target="_blank" attribute.I have even added a relevant YouTube video by using iframe tag.
 
 ## TASK2
-  
+https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/task2.0.png
+
+Downloaded the source code and ran the code given in the in-class folder.  
+Later, I have added 3 images in the html page.
+1.removed the sign-in button and added bell-notification icon in the navigation-bar block.
+2.user-icon int he navigation-bar block
+3.recently used picture right below the google search bar.
+
+## TASK3
+https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/task3.0.png
+
+I have written the code for TicTac by creating 3x3 table using <table>. I have create 3 rows by using <tr> and columns by diving the rows using <td>.Later i have removed the borders and made a TicTac game table.
