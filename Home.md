@@ -41,7 +41,11 @@ The inline elements which I used are:
 5.em     (Emphasis Tag)
 
 
-I have also added images which are clickable i.e., they are redirected to other page when clicked, I did this by using Target="_blank" attribute.I have even added a relevant YouTube video by using iframe tag.
+I have also added images which are clickable i.e., they are redirected to other page when clicked, I did this by using Target="_blank" attribute.
+https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Task1/images/ABDe.jpg
+
+I have even added a relevant YouTube video by using iframe tag.
+https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Task1/videos/AB%20de%20Villiers.mp4
 
 ## TASK2
 https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/task2.0.png
@@ -49,8 +53,11 @@ https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/task2.0.
 Downloaded the source code and ran the code given in the in-class folder.  
 Later, I have added 3 images in the html page.
 1.removed the sign-in button and added bell-notification icon in the navigation-bar block.
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWA0ULrScgcf4z0dWYMaG94D2sDUfF05sPS9affqpUNNhDe03Y
 2.user-icon int he navigation-bar block
+https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Task2/user-icon.jpg
 3.recently used picture right below the google search bar.
+https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Task2/google.png
 
 ## TASK3
 https://github.com/Bhavaz/web-programming-/blob/master/ICP1/Screenshots/task3.0.png
