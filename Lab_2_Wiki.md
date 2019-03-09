@@ -60,6 +60,9 @@
 * The home page looks like this to the user showing the options to type an entity(person,thing,place) and there is a search button right below the text bar.
 ![](https://github.com/Bhavaz/web-programming-/blob/master/LAB2/Documentation/Google%201.0.png)
 
+##API
+
+
 ![](https://github.com/Bhavaz/web-programming-/blob/master/LAB2/Documentation/Google%202.0.png)
 
 ### Output Page:_
