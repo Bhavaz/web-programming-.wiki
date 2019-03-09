@@ -1,10 +1,10 @@
-# Assignment_3 Objective : 
+# Lab_2 Objective : 
 
-To create login and Register pages implementing local storage on register page. Also to integrate _Nutritionix_ and _IBM Watson text to speech_ APIs in the application.
+
 
 ## Submitted by :
 
-**Dinesh Kumar Reddy Kusam :** Class ID - 14 and **Sravan Pagadala :** Class ID - 21
+**Bhavaz Akula:** Class ID - 2 , **Kranthi Kiran Reddy Vanga :** Class ID - 29 and **Gowtham Varma Vegesna :** Class ID - 30
 
 ## Implementations:
 
