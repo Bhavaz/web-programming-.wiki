@@ -1,21 +1,21 @@
 # Lab_2 Objective : 
-
-
+1. Create a snake game web application using angular
+2. create an application using Google Knowledge GraphSearch API in angular.
 
 ## Submitted by :
 
 **Bhavaz Akula:** Class ID - 2 , **Kranthi Kiran Reddy Vanga :** Class ID - 29 and **Gowtham Varma Vegesna :** Class ID - 30
 
+***ASSIGNMENT 2:-
+
 ## Implementations:
 
-* Registration page with local storage and Login page with proper validations.
-* The login user would be able to view the required information of the selected item.
-* With the use of text-speech service, the selected item information would be read out.
+1. Created a key using Google Knowledge GraphSearch API in Google Developer Console and used it in the angular project.
 
 ### _The Application Home page :_
 
-* The home page looks like this to the user showing the options to Login or to register. The user would login to the application if he has already registers or otherwise the user would need to register forst and then try to login.
-![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab3/Documentation/home.JPG)
+* The home page looks like this to the user showing the options to start the game. The user would click on start game to play the game.
+![]()
 
 ### _Search Page:_
 
