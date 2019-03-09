@@ -57,33 +57,29 @@
 
 ### _The Application Home page :_
 
-* The home page looks like this to the user showing the options to start the game. The user would click on start game to play the game.
-![](https://github.com/Bhavaz/web-programming-/blob/master/LAB2/Documentation/snake%201.0.png)
+* The home page looks like this to the user showing the options to type an entity(person,thing,place) and there is a search button right below the text bar.
+![](https://github.com/Bhavaz/web-programming-/blob/master/LAB2/Documentation/Google%201.0.png)
+
+![](https://github.com/Bhavaz/web-programming-/blob/master/LAB2/Documentation/Google%202.0.png)
 
 ### Output Page:_
 
-* Here are the outputs showing gameover, score updation, 
-![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab3/Documentation/output.JPG)
-![homeage](https://github.com/Bhavaz/web-programming-/blob/master/LAB2/Documentation/snake%202.0.png)
+* Here are the outputs showing the name, discription, wikipedia link and detailed discription. 
+![](https://github.com/Bhavaz/web-programming-/blob/master/LAB2/Documentation/output-google-1.png)
+
+![output](https://github.com/Bhavaz/web-programming-/blob/master/LAB2/Documentation/output-google-2.png)
+
 ## Code Screen-shots :
 
-![code1](https://github.com/Bhavaz/web-programming-/blob/master/LAB2/Documentation/snake%203.0.jpg)
+![code1](https://github.com/Bhavaz/web-programming-/blob/master/LAB2/Documentation/code-google-1.png)
 
-![code2](https://github.com/Bhavaz/web-programming-/blob/master/LAB2/Documentation/snake%204.0.jpg)
-
-![code3](https://github.com/Bhavaz/web-programming-/blob/master/LAB2/Documentation/snake%205.0.png)
-
-![code4](https://github.com/Bhavaz/web-programming-/blob/master/LAB2/Documentation/snake%206.0.png)
-
-![code 5](https://github.com/Bhavaz/web-programming-/blob/master/LAB2/Documentation/snake%207.0.png)
-
-![code 6](https://github.com/Bhavaz/web-programming-/blob/master/LAB2/Documentation/snake%208.0.png)
-
+![code2](https://github.com/Bhavaz/web-programming-/blob/master/LAB2/Documentation/code-google-2.png)
 
 ### _HTML file:_
-https://github.com/Bhavaz/web-programming-/blob/master/LAB2/Code/Google%20Search/src/app/app.component.html
+![html](https://github.com/Bhavaz/web-programming-/blob/master/LAB2/Documentation/Google%20Html.png)
 
-### _App Module File:_
-![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab3/Documentation/app_module.JPG)
+##CSS_file:_
+![css](https://github.com/Bhavaz/web-programming-/blob/master/LAB2/Documentation/google%20css.png)
+
 
 
